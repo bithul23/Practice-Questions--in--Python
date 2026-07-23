@@ -1,0 +1,4 @@
+for i in range(1,11):
+    print("*"*50)
+    for j in range(1,11):
+        print("MulTable {}*{}={}".format(i,j,i*j))
